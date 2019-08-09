@@ -18,7 +18,7 @@ Now you can use module to load and see cemac modules e.g.
 
 ```bash
 module avail 
-module load cemac/module
+module load <cemac-module>
 ```
 
 ## Reporting problems
