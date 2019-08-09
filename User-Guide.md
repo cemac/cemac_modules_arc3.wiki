@@ -5,14 +5,14 @@ The process is fairly simple;
 **Either** run these commands
 
 ```bash
-module use /home/home02/earwrf/privatemodules
-module add /home/home02/earwrf/privatemodules
+module use /home/home02/earwrf/privatemodules/
+module add /home/home02/earwrf/privatemodules/
 ```
 **or** add these lines to your `.bash_profile`
 
 ```bash 
-eval "$(module use /home/home02/earwrf/privatemodules)"
-eval "$(module add /home/home02/earwrf/privatemodules)"
+eval "$(module use /home/home02/earwrf/privatemodules/)"
+eval "$(module add /home/home02/earwrf/privatemodules/)"
 ```
 Now you can use module to load and see cemac modules e.g.
 
