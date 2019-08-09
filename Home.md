@@ -1,6 +1,6 @@
 # CEMAC Modules on Arc 3 #
 
-As multiple team memeber may update this please keep track of work already done
+As multiple team members may update this please keep track of work already done
 
 ## Modules
 
